@@ -18,7 +18,7 @@
 
 ## 🌐 Socials
 
-[LinkedIn](#) • [Portfolio](https://jemiportfolio-two.vercel.app/) • [GitHub](https://github.com/)
+[LinkedIn](https://www.linkedin.com/in/jemi-sheth-3082622a8/) • [Portfolio](https://jemiportfolio-two.vercel.app/) • [GitHub](https://github.com/)
 
 ---
 
@@ -33,12 +33,9 @@
 
 ### 🎨 Frontend Development
 
-* HTML5
-* CSS3
-* JavaScript
-* TypeScript
 * React.js
 * Next.js
+* JavaScript
 * Redux
 * Tailwind CSS
 * Framer Motion
@@ -55,6 +52,7 @@
 
 * MongoDB
 * MySQL
+* PostgreSQL
 * Firebase
 * Cloudinary
 
@@ -63,11 +61,6 @@
 * Git
 * GitHub
 * Postman
-* Docker
 * Vercel
+* AWS
 * Render
-
-### 🎨 Design Tools
-
-* Figma
-* Canva
